@@ -62,7 +62,7 @@ As associações observadas não comprovam causalidade. As comparações entre g
 
 ## Como executar
 
-1. Acesse o [Abrir notebook no Google Colab](https://colab.research.google.com/github/deliannepurgato/mvp-analise-desempenho-escolar/blob/main/An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb)
+1. Acesse o [Abrir notebook no Google Colab](https://colab.research.google.com/github/deliannepurgato/mvp-analise-desempenho-escolar/blob/main/An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/deliannepurgato/mvp-analise-desempenho-escolar/blob/main/An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb)
 2. Para executar, faça login em uma conta Google e, se necessário, salve uma cópia do notebook no seu Drive.
 3. Conecte-se a um ambiente de execução.
 4. Execute todas as células na ordem, desde o início.
