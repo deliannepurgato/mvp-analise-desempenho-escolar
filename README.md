@@ -60,16 +60,17 @@ Não foram aplicadas normalização ou padronização, pois a análise utiliza a
 
 As associações observadas não comprovam causalidade. As comparações entre grupos não demonstram significância ou equivalência estatística.
 
-## Como executar
+## Estrutura do Repositório
 
-1. Acesse o [Abrir notebook no Google Colab](https://colab.research.google.com/github/deliannepurgato/mvp-analise-desempenho-escolar/blob/main/An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/deliannepurgato/mvp-analise-desempenho-escolar/blob/main/An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb)
-2. Para executar, faça login em uma conta Google e, se necessário, salve uma cópia do notebook no seu Drive.
-3. Conecte-se a um ambiente de execução.
-4. Execute todas as células na ordem, desde o início.
+* 'Análise_de_Dados_e_Boas_Práticas.ipynb' - Notebook principal do projeto
+* 'StudentPerformanceFactors.csv' - Conjunto de dados utilizado
+* 'README.md' - Informações gerais do projeto
 
-O CSV é carregado diretamente deste repositório, sem necessidade de upload manual, tokens ou credenciais de acesso aos dados. É necessária conexão com a internet.
+## Notebook
 
-A base preparada é gerada pelo próprio código do notebook. Não é necessário um segundo arquivo CSV.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/deliannepurgato/mvp-analise-desempenho-escolar/blob/main/An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb)
+
+[Abrir notebook no Google Colab](https://colab.research.google.com/github/deliannepurgato/mvp-analise-desempenho-escolar/blob/main/An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas.ipynb)
 
 ## Bibliotecas utilizadas
 
